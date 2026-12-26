@@ -18,4 +18,4 @@ projeto de estudo e página-modelo para negócios locais.
 
 ## Status
 
-Em desenvolvimento — publicação em breve via GitHub Pages.
+Publicado: https://jodihssouza.github.io/Barbearia-modelo/
